@@ -194,8 +194,8 @@ No activity tracked
 <!--START_SECTION:recent-repos-->
 | Repository | Description | Updated |
 |---|---|---|
+| [hqnn](https://github.com/AaravVatsh27/hqnn) | No description yet | Dec 9, 2026 |
 | [Crop-Recommendation-ML](https://github.com/AaravVatsh27/Crop-Recommendation-ML) | No description yet | Dec 2, 2026 |
-| [GuideMe](https://github.com/AaravVatsh27/GuideMe) | No description yet | Nov 10, 2026 |
 <!--END_SECTION:recent-repos-->
 
 <div align="center">
